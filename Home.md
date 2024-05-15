@@ -1,5 +1,3 @@
 # Welcome to the Test-Murakami wiki!
 
-テスト
-
-ああああ
+ここに仕様を書くイメージ？
